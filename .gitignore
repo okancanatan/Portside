@@ -27,3 +27,24 @@ rustc-ice-*.txt
 # Added by cargo
 
 /target
+
+# Local project notes
+/idea.md
+/designtaste.md
+/AGENTS.md
+
+# Private configuration, credentials and integration work
+.env
+.env.*
+!/.env.example
+/agent-bridge/
+/private/
+/integration-private/
+/credentials/
+*.pem
+*.key
+*.log
+
+# Python integration-test cache
+__pycache__/
+*.pyc
