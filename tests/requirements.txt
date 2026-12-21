@@ -1,0 +1,2 @@
+# Development-only terminal screen parser; not a Portside runtime dependency.
+pyte==0.8.2
